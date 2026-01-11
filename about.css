@@ -1,0 +1,111 @@
+
+  /* ============= SECTION ============= */
+  .hero-section {
+    position: relative;
+    width: 100%;
+    height: 65vh;
+    background: url('image/plasticsurgerymanimage.webp') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+  }
+
+  /* Dark overlay */
+  .hero-section::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 20px;
+  }
+
+  .hero-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .hero-content p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #e8e8e8;
+  }
+
+  /* ============= INFO CARDS ============= */
+  .info-section {
+    position: relative;
+    margin-top: -100px; /* Overlap effect */
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 20px 60px;
+    z-index: 3;
+  }
+
+  .info-card {
+    background: #fff;
+    color: #333;
+    flex: 1 1 300px;
+    max-width: 360px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 30px 25px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .info-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  }
+
+  .info-card h3 {
+    color: var(--accent);
+    margin-bottom: 12px;
+    font-size: 1.3em;
+  }
+
+  .info-card p {
+    font-size: 0.95em;
+    line-height: 1.5;
+    color: #555;
+  }
+
+  /* ============= RESPONSIVE DESIGN ============= */
+  @media (max-width: 768px) {
+    .hero-section {
+      height: 50vh;
+    }
+
+    .hero-content h2 {
+      font-size: 1.8em;
+    }
+
+    .hero-content p {
+      font-size: 0.9em;
+    }
+
+    .info-section {
+      margin-top: 0; /* Remove overlap on mobile */
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .info-card {
+      width: 90%;
+      max-width: 400px;
+      margin-top: 20px;
+    }
+  }
